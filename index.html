@@ -3,110 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-   <title>Ernest Monyatsi</title>
+    <title>Ernest Monyatsi</title>
     <meta name="description" content="Ernest Monyatsi, BSc IT student at Limkokwing University, learning software development. Projects in Java and MySQL.">
-  <style>
-        body {
-            max-width: 720px;
-            margin: 0 auto;
-            padding: 40px 20px;
-            font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-            line-height: 1.6;
-            color: #1b1f24;
-            background: #f6f7f9;
-        }
-        h1 {
-            font-size: 2.4rem;
-            margin-bottom: 4px;
-        }
-        h2 {
-            margin-top: 40px;
-            border-bottom: 2px solid #1f6feb;
-            padding-bottom: 6px;
-        }
-        a {
-            color: #1f6feb;
-            
-    }
-    
-        .card {
-            background: #ffffff;
-            border: 1px solid #e1e5ea;
-            border-radius: 12px;
-            padding: 20px;
-        }
-        .card h3 {
-            margin-top: 0;
-        }
-        
-        .buttons {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
-        .btn {
-            display: inline-block;
-            padding: 10px 18px;
-            border: 1px solid #1f6feb;
-            border-radius: 8px;
-            font-weight: 600;
-            text-decoration: none;
-        }
-        .btn.primary {
-            background: #1f6feb;
-            color: #ffffff;
-        }
-        .btn:hover {
-            opacity: 0.85;
-        }
-        
-        .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            padding: 0;
-            list-style: none;
-        }
-        .tags li {
-            padding: 4px 12px;
-            border: 1px solid #e1e5ea;
-            border-radius: 999px;
-            background: #ffffff;
-            font-size: 0.9rem;
-        }
-        
-        footer {
-            margin-top: 48px;
-            padding-top: 16px;
-            border-top: 1px solid #e1e5ea;
-            color: #5b6573;
-            font-size: 0.85rem;
-        }
-        
-        @media (prefers-color-scheme: dark) {
-            body {
-                color: #e8ecf1;
-                background: #0f1318;
-            }
-            h2 {
-                border-bottom-color: #5aa2ff;
-            }
-            a {
-                color: #5aa2ff;
-            }
-            .card,
-            .tags li {
-                background: #171c23;
-                border-color: #28303a;
-            }
-            footer {
-                border-top-color: #28303a;
-                color: #9aa5b3;
-            }
-        }
-        </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+        <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
     <h1>Ernest Monyatsi</h1>
     <p>BSc IT Student and Aspiring Software Developer</p>
 
@@ -116,6 +23,7 @@
         I’m currently learning more about software development and building
         projects to practise what I learn.
     </p>
+
     <h2>Skills</h2>
     <ul class="tags">
         <li>SQL</li>
@@ -127,8 +35,9 @@
         <li>HTML</li>
         <li>CSS</li>
     </ul>
+
     <h2>Featured project</h2>
-       <div class="card">
+    <div class="card">
         <h3>Employee Management System</h3>
         <p>
             A MySQL database with triggers, stored procedures and indexes, paired
@@ -141,15 +50,15 @@
             </a>
         </p>
     </div>
-     </p>
 
     <h2>Contact</h2>
-       <div class="buttons">
+    <div class="buttons">
         <a class="btn primary" href="mailto:thabange14@gmail.com">Email me</a>
         <a class="btn" href="https://www.linkedin.com/in/ernest-monyatsi-9a0462404">LinkedIn</a>
         <a class="btn" href="https://github.com/thabange14">GitHub</a>
     </div>
-        <footer>
+
+    <footer>
         <p>© 2026 Ernest Monyatsi</p>
     </footer>
 </body>

@@ -1,0 +1,123 @@
+body {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.6;
+    color: #1b1f24;
+    background: #f6f7f9;
+}
+h1 {
+    font-size: 2.4rem;
+    margin-bottom: 4px;
+}
+h2 {
+    margin-top: 40px;
+    border-bottom: 2px solid #1f6feb;
+    padding-bottom: 6px;
+}
+a {
+    color: #1f6feb;
+}
+.card {
+    background: #ffffff;
+    border: 1px solid #e1e5ea;
+    border-radius: 12px;
+    padding: 20px;
+}
+.card h3 {
+    margin-top: 0;
+}
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border: 1px solid #1f6feb;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.btn.primary {
+    background: #1f6feb;
+    color: #ffffff;
+}
+.btn:hover {
+    opacity: 0.85;
+}
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    list-style: none;
+}
+.tags li {
+    padding: 4px 12px;
+    border: 1px solid #e1e5ea;
+    border-radius: 999px;
+    background: #ffffff;
+    font-size: 0.9rem;
+}
+footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid #e1e5ea;
+    color: #5b6573;
+    font-size: 0.85rem;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-bottom: 16px;
+    margin-bottom: 32px;
+    border-bottom: 1px solid #e1e5ea;
+}
+nav a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #5b6573;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+}
+nav a:hover,
+nav a.active {
+    color: #1f6feb;
+    border-bottom-color: #1f6feb;
+}
+@media (prefers-color-scheme: dark) {
+    body {
+        color: #e8ecf1;
+        background: #0f1318;
+    }
+    h2 {
+        border-bottom-color: #5aa2ff;
+    }
+    a {
+        color: #5aa2ff;
+    }
+    .card,
+    .tags li {
+        background: #171c23;
+        border-color: #28303a;
+    }
+    footer {
+        border-top-color: #28303a;
+        color: #9aa5b3;
+    }
+        nav {
+        border-bottom-color: #28303a;
+    }
+    nav a {
+        color: #9aa5b3;
+    }
+    nav a:hover,
+    nav a.active {
+        color: #5aa2ff;
+        border-bottom-color: #5aa2ff;
+    }
+}
